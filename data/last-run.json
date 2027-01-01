@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "startedUtc": "2026-12-30T18:29:49.052Z",
+  "startedUtc": "2027-01-01T18:53:17.163Z",
   "range": {
-    "start": "2026-11-01T00:00:00.000Z",
-    "end": "2027-01-01T00:00:00.000Z"
+    "start": "2026-12-01T00:00:00.000Z",
+    "end": "2027-02-01T00:00:00.000Z"
   },
   "computed": 0,
   "reused": 0,
   "failed": [],
   "deferred": 0,
   "budgetExhausted": false,
-  "finishedUtc": "2026-12-30T18:29:49.052Z"
+  "finishedUtc": "2027-01-01T18:53:17.164Z"
 }
